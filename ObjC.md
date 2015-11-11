@@ -1,4 +1,4 @@
-Checking if a string is numeric or not  
+**Checking if a string is numeric or not**  
 http://stackoverflow.com/questions/11588571/ios-how-do-i-check-if-a-string-is-numeric-or-not  
 http://stackoverflow.com/questions/1320295/check-that-a-input-to-uitextfield-is-numeric-only  
 http://stackoverflow.com/questions/6091414/finding-out-whether-a-string-is-numeric-or-not  
@@ -20,3 +20,18 @@ NSCharacterSet *inStringSet = [NSCharacterSet characterSetWithCharactersInString
 valid = [alphaNums isSupersetOfSet:inStringSet];    
 if (!valid) // Not numeric
 ```
+
+
+**Declaring constants**  
+Integer? Just add like this -  
+```objective-c
+#define var_name 2
+```
+String? Declare as static constants -
+```objective-c
+static NSString* const var_name @"String";
+```
+http://stackoverflow.com/questions/1937685/static-nsstring-usage-vs-inline-nsstring-constants  
+http://stackoverflow.com/questions/2092005/when-to-use-static-string-vs-define  
+http://stackoverflow.com/questions/18283988/ios-define-or-static-const-for-global-strings  
+
