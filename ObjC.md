@@ -1,3 +1,12 @@
+**Numbers, Formatting, Conversions**  
+http://stackoverflow.com/questions/2573611/converting-nsdecimalnumber-to-nsstring  
+http://stackoverflow.com/questions/2985170/format-string-integer-with-leading-zeros  
+http://stackoverflow.com/questions/4793181/how-to-increment-a-nsnumber  
+http://stackoverflow.com/questions/4358987/objective-c-convert-number-to-nsnumber  
+
+**Strings**
+http://stackoverflow.com/questions/1612337/objective-c-best-way-to-extract-substring-from-nsstring
+
 **Checking if a string is numeric or not**  
 http://stackoverflow.com/questions/11588571/ios-how-do-i-check-if-a-string-is-numeric-or-not  
 http://stackoverflow.com/questions/1320295/check-that-a-input-to-uitextfield-is-numeric-only  
