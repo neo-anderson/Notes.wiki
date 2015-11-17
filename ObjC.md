@@ -3,9 +3,11 @@ http://stackoverflow.com/questions/2573611/converting-nsdecimalnumber-to-nsstrin
 http://stackoverflow.com/questions/2985170/format-string-integer-with-leading-zeros  
 http://stackoverflow.com/questions/4793181/how-to-increment-a-nsnumber  
 http://stackoverflow.com/questions/4358987/objective-c-convert-number-to-nsnumber  
+http://stackoverflow.com/questions/6634244/can-not-assign-a-float-to-nsnumber
 
 **Strings**  
-http://stackoverflow.com/questions/1612337/objective-c-best-way-to-extract-substring-from-nsstring
+http://stackoverflow.com/questions/1612337/objective-c-best-way-to-extract-substring-from-nsstring  
+http://stackoverflow.com/questions/19464261/xctassertequal-fails-to-compare-two-string-values  
 
 **Checking if a string is numeric or not**  
 http://stackoverflow.com/questions/11588571/ios-how-do-i-check-if-a-string-is-numeric-or-not  
