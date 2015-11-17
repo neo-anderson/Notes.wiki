@@ -4,7 +4,7 @@ http://stackoverflow.com/questions/2985170/format-string-integer-with-leading-ze
 http://stackoverflow.com/questions/4793181/how-to-increment-a-nsnumber  
 http://stackoverflow.com/questions/4358987/objective-c-convert-number-to-nsnumber  
 
-**Strings**
+**Strings**  
 http://stackoverflow.com/questions/1612337/objective-c-best-way-to-extract-substring-from-nsstring
 
 **Checking if a string is numeric or not**  
