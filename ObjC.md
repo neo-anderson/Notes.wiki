@@ -4,6 +4,7 @@ http://stackoverflow.com/questions/2985170/format-string-integer-with-leading-ze
 http://stackoverflow.com/questions/4793181/how-to-increment-a-nsnumber  
 http://stackoverflow.com/questions/4358987/objective-c-convert-number-to-nsnumber  
 http://stackoverflow.com/questions/6634244/can-not-assign-a-float-to-nsnumber
+http://stackoverflow.com/questions/20373785/how-to-divide-nsdecimalnumber-by-integer
 
 **Strings**  
 http://stackoverflow.com/questions/1612337/objective-c-best-way-to-extract-substring-from-nsstring  
